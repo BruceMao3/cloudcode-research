@@ -1,0 +1,12 @@
+{
+  "name": "cloudcode-research",
+  "version": "0.0.0",
+  "description": "Educational excerpts from CloudCode (Claude Code engine fork with multi-provider support). Not a runnable project.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BruceMao3/cloudcode-research.git"
+  },
+  "_note": "This package.json is a stub. The code excerpts in src/ depend on the full Claude Code engine (see https://github.com/BruceMao3/open-agent-sdk-fullengine). This repo is for reading/learning only — it cannot be installed and run standalone."
+}
